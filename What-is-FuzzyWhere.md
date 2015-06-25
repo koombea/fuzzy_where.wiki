@@ -20,17 +20,12 @@ For example, let’s assume the table employee with the following data:
 | 10  | Lor Ips  | 42   | 170     | 65      | 750     |
 
 And the following query: 
-```SQL
-SELECT * FROM employee WHERE age=aprox_34_years and height=tall and weight=heavy and salary=regular_salary  
-```
-
-And its equivalent on FuzzyWhere
 
 ```ruby
 Employee.fuzzy_where(age: :aprox_34_years, height: :tall, weight: :heavy, salary: :regular_salary)
 ```
 
-with these fuzzy predicates defined as:
+With these fuzzy predicates defined as:
 
 ```yaml
 aprox_34_years:
