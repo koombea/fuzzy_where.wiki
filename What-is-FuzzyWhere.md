@@ -64,7 +64,7 @@ SELECT * FROM "employees" WHERE ("employees".age > 30) AND ("employees".age < 38
 And make the following calculations:
 
 | Id  | aprox_34_years | tall | heavy | regular_salary | final |
-| :-: | :------------- | :--- | :---- | :------------- | : --- |
+| :-: | :------------- | :--- | :---- | :------------- | :---  |
 | 1   | 0              | 0.68 | 0     | 1              | 0     |
 | 2   | 0.5            | 1    | 0.5   | 1              | 0.5   |
 | 3   | 1              | 0.83 | 0.3   | 0              | 0     |
