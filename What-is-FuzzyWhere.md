@@ -80,7 +80,7 @@ And make the following calculations:
 To finally return these record from the database with the membership degree
 
 | Id  | final |
-| :-: | : --- |
+| :-: | :---  |
 | 9   | 0.75  |
 | 2   | 0.5   |
 | 5   | 0.375 |
