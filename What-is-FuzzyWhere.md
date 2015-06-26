@@ -1,9 +1,9 @@
-# Fuzzy Where, an implementation of SQLf for ActiveRecord
+# FuzzyWhere, an implementation of SQLf for ActiveRecord
 
-When you make a query to a database you usually use precise conditions to obtain a row set that satisfice these conditions, let’s say you wish to obtain a set of hotels that are cheap, according to your preference you will make a SQL query like SELEC * FROM hotels WHERE price < 30, wouldn’t it be nice if you could just write SELEC * FROM hotels WHERE price = cheap. 
-SQLf is an extension of SQL that allows you to do exactly that and much more, all based on the theory of fuzzy sets and fuzzy relations. 
+When you make a query to a database you usually use precise conditions to obtain a row set that satisfice these conditions, let’s say you wish to obtain a set of hotels that are cheap, according to your preference you will make a SQL query like SELECT * FROM hotels WHERE price < 30, wouldn’t it be nice if you could just write SELECT * FROM hotels WHERE price = cheap. 
+[SQLf](https://en.wikipedia.org/wiki/SQLf) is an extension of SQL that allows you to do exactly that and much more, all based on the theory of fuzzy sets and fuzzy relations. 
 
-We don’t intend to show here all the specifications given by SQLf, you can refer to the works of Pivet and Bosc for that, let’s just assume for the moment that SQLf allows you to use fuzzy predicates in your WHERE conditions. 
+We don’t intend to show here all the specifications given by SQLf, you can refer to the works of Pivert and Bosc for that, let’s just assume for the moment that SQLf allows you to use fuzzy predicates in your WHERE conditions. 
 For example, let’s assume the table employee with the following data: 
 
 | Id  | Name     | Age  | Height  | Weight  | Salary  |
