@@ -3,8 +3,9 @@ When you make a query to a database you usually use precise conditions to obtain
 
 ### FuzzyWhere, an implementation of SQLf for ActiveRecord
 
-We don’t intend to show here all the specifications given by SQLf, you can refer to the works of Pivert and Bosc for that, let’s just assume for the moment that SQLf allows you to use fuzzy predicates in your WHERE conditions. 
-For example, let’s assume the table employee with the following data: 
+We don’t intend to show here all the specifications given by SQLf, you can refer to the works of Pivert and Bosc for that, let’s just assume for the moment that SQLf allows you to use fuzzy predicates in your WHERE conditions.
+
+For example, let’s assume the table `employees` with the following data: 
 
 | Id  | Name     | Age  | Height  | Weight  | Salary  |
 | --: | :------- | ---: | ------: | ------: | ------: |
@@ -72,9 +73,9 @@ And make the following calculations:
 | 10  | 0              | 0.7  | 0     | 0              | 0     |
 
 
-To finally return these record from the database with the membership degree
+To finally return these records from the database with theirs membership degree to the conditions provided
 
-| Id  | final |
+| Id  | Mu    |
 | :-: | :---  |
 | 9   | 0.75  |
 | 2   | 0.5   |
