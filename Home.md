@@ -1,1 +1,1 @@
-Welcome to the fuzzy_where wiki!
+Welcome to the FuzzyWhere Wiki where you'll additional information about FuzzyWhere and answers to the most frequently asked questions.
