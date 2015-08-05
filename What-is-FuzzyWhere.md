@@ -3,4 +3,12 @@ When you make a query to a database you usually use precise conditions to obtain
 
 ### FuzzyWhere, an implementation of SQLf for ActiveRecord
 
+`FuzzyWhere` intends to bring the SQLf proposal to `ActiveRecord` and allow you to do operations as:
+
+```ruby
+Hotel.fuzzy_where(price: :cheap) 
+Sensor.fuzzy_where(temperature: :hot, installation: :old)
+Employee.fuzzy_where(age: :aprox_34_years, height: :tall, weight: :heavy, salary: :regular_salary)
+```
+
 
